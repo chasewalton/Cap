@@ -46,6 +46,7 @@ export async function proxy(request: NextRequest) {
 				path.startsWith("/s/") ||
 				path.startsWith("/c/") ||
 				path.startsWith("/middleware") ||
+				path.startsWith("/.well-known") ||
 				path.startsWith("/dashboard") ||
 				path.startsWith("/onboarding") ||
 				path.startsWith("/api") ||
